@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" width="100%" alt="Akshith — a personal archive. Cream and brown banner with an AK monogram." />
+    <img src="https://raw.githubusercontent.com/akshhith/akshhith/1c19500358e37e713855ea63269cdb8233c1a7fc/assets/profile-banner.svg" width="100%" alt="Akshith — a personal archive. Charcoal and light grey banner." />
 </p>
 
 <p align="center"><sub>Choose the work you’re here for.</sub></p>
