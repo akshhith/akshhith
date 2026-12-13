@@ -1,41 +1,79 @@
-# Akshith
+<p align="center">
+  <img src="assets/profile-banner.svg" width="100%" alt="Akshith — a personal archive. Cream and brown banner with an AK monogram." />
+</p>
 
-Choose the work you’re here for.
+<p align="center"><sub>Choose the work you’re here for.</sub></p>
+
+<br>
 
 <details>
-<summary><b>Marketing</b></summary>
+<summary><strong>MARKETING</strong> &nbsp; / &nbsp; strategy, content &amp; campaigns</summary>
 
-### Content with a purpose.
+<br>
 
-I work on social content, brand messaging, and customer acquisition.
+<sub>FASHION ACCESSORIES · SOCIAL CONTENT · CUSTOMER ACQUISITION</sub>
 
-**Selected work**
+### Give the brand a reason to be remembered.
 
-- **MISTRY — Beyond the Product Photo**  
-  A four-slide fashion accessories carousel, developed through campaign planning, copywriting, and Canva design. Uncommissioned portfolio concept.
+I’m drawn to brands with a strong visual identity. My work brings together copy, content direction, and a clear next step for the customer.
 
-- **Buzzdeals — Client acquisition campaign**  
-  Acquired three clients in three days through direct outreach within my network.
+#### MISTRY — Beyond the Product Photo
 
-[Explore my marketing portfolio](https://akshith-studio.sappytamarind16.chatgpt.site/#work)
+<p>
+<a href="https://akshith-studio.sappytamarind16.chatgpt.site/#work"><img src="https://akshith-studio.sappytamarind16.chatgpt.site/assets/mistry/1.png" width="230" alt="MISTRY carousel cover designed by Akshith: Before it becomes your bag." /></a>
+</p>
+
+**Material. Maker. Product.** A four-slide fashion accessories carousel, from the opening hook to the closing invitation.
+
+Campaign concept, copywriting, and Canva design. **Uncommissioned portfolio work.**
+
+[View the complete carousel](https://akshith-studio.sappytamarind16.chatgpt.site/#work)
+
+#### Buzzdeals — Client acquisition
+
+**3 clients in 3 days**, acquired through direct outreach within my network.
+
+<br>
+
+[Explore my marketing portfolio](https://akshith-studio.sappytamarind16.chatgpt.site/) &nbsp; / &nbsp; [Discuss a marketing project](mailto:akshithh2010@gmail.com?subject=Marketing)
+
+<br>
 
 </details>
 
+<br>
+
 <details>
-<summary><b>Filmmaking</b></summary>
+<summary><strong>FILMMAKING</strong> &nbsp; / &nbsp; stories, images &amp; collaboration</summary>
 
-### Stories I want to help bring to life.
+<br>
 
-I’m building my filmmaking practice and connecting with people who care about storytelling.
+<sub>STORY DEVELOPMENT · VISUAL STORYTELLING · CREATIVE COLLABORATION</sub>
 
-Interested in story development, visual storytelling, and creative collaboration.
+### Drawn to what stays unsaid.
 
-This section will grow as I develop work I’m ready to share.
+I’m developing my filmmaking practice, with an interest in quiet tension, deliberate framing, and character-led stories.
 
-[Talk filmmaking](mailto:akshithh2010@gmail.com?subject=Filmmaking)
+**What interests me**
+
+Psychological thrillers, strong visual worlds, and the choices that make a scene stay with you.
+
+**Who I’d like to meet**
+
+Filmmakers, writers, and creative teams working on stories they care about. I’m open to conversations and opportunities to contribute to a project.
+
+<sub>Selected film work will be added as it is ready.</sub>
+
+<br>
+
+[Start a filmmaking conversation](mailto:akshithh2010@gmail.com?subject=Filmmaking)
+
+<br>
 
 </details>
+
+<br>
 
 ---
 
-[Get in touch](mailto:akshithh2010@gmail.com)
+<p align="center"><sub><a href="mailto:akshithh2010@gmail.com">GET IN TOUCH</a> &nbsp; · &nbsp; OPEN TO REMOTE COLLABORATIONS</sub></p>
